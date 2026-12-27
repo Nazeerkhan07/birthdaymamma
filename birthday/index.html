@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sarvani ❤️</title>
+<style>
+:root{--lav:#eadcf7;--deep:#9564b4;--pink:#f3b9d5;--ink:#684b79}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,serif;color:var(--ink);background:radial-gradient(circle at 20% 15%,#fff 0,transparent 28%),linear-gradient(135deg,#f8edff,#eadcf7 48%,#fce8f2);overflow-x:hidden}
+main{width:min(1000px,92%);margin:auto;padding:35px 0 70px;text-align:center;position:relative;z-index:1}
+h1{font-size:clamp(2.3rem,7vw,4.7rem);margin:15px 0;color:var(--deep);font-weight:normal}
+#birthdayName{display:inline-block;color:#df82b0;text-shadow:0 0 15px #fff;animation:glow 2s ease-in-out infinite alternate}
+.red-heart{display:inline-block;color:#e32636;animation:beat 1s infinite}
+.subtitle{font-size:1.15rem;line-height:1.8;max-width:720px;margin:12px auto 25px}
+.panel{background:#ffffffb8;border:1px solid #fff;border-radius:25px;padding:25px;margin:24px auto;box-shadow:0 12px 35px #8d68a326;backdrop-filter:blur(8px)}
+button{border:0;border-radius:30px;padding:12px 22px;margin:7px;background:linear-gradient(135deg,#bd91d8,#edafd0);color:white;font-size:1rem;cursor:pointer;box-shadow:0 5px 14px #9a70b333}
+button:hover{transform:translateY(-2px)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.photo-card{background:#fff;padding:10px 10px 18px;border-radius:10px;box-shadow:0 8px 22px #795b8b25;transform:rotate(-2deg);transition:.3s}
+.photo-card:nth-child(even){transform:rotate(2deg)}
+.photo-card:hover{transform:rotate(0) scale(1.04)}
+.photo-card img{width:100%;height:220px;object-fit:cover;border-radius:7px;display:block;background:#f2e8f8}
+.photo-card p{font-style:italic;color:#9564b4;margin:12px 0 0}
+.note{font-size:1.12rem;line-height:1.9}
+.gift{font-size:4rem;cursor:pointer;display:inline-block;transition:.3s}
+.gift:hover{transform:scale(1.12) rotate(-5deg)}
+.hidden-message{display:none;margin-top:15px;font-size:1.2rem;color:#b45c91}
+.envelope{font-size:3.4rem;cursor:pointer;display:inline-block;transition:.4s}
+.envelope.open{transform:rotate(-12deg) scale(1.15)}
+#letter{display:none;margin-top:15px}
+.butterfly{position:fixed;z-index:0;pointer-events:none;font-size:25px;animation:fly 18s linear infinite}
+.b1{top:18%;left:-50px}.b2{top:58%;left:-60px;animation-delay:5s;animation-duration:22s}.b3{top:78%;left:-60px;animation-delay:10s;animation-duration:20s}
+@keyframes fly{0%{transform:translateX(-5vw) translateY(0) rotate(-12deg)}25%{transform:translateX(30vw) translateY(-35px) rotate(12deg)}50%{transform:translateX(60vw) translateY(20px) rotate(-8deg)}75%{transform:translateX(90vw) translateY(-30px) rotate(10deg)}100%{transform:translateX(115vw) translateY(0) rotate(-12deg)}}
+.bow{position:fixed;z-index:2;font-size:42px;opacity:.85;pointer-events:none}
+.bow.tl{top:12px;left:14px}.bow.tr{top:12px;right:14px;transform:scaleX(-1)}.bow.bl{bottom:12px;left:14px}.bow.br{bottom:12px;right:14px;transform:scaleX(-1)}
+.petal{position:fixed;top:-30px;z-index:0;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
+@keyframes glow{from{text-shadow:0 0 4px #fff}to{text-shadow:0 0 22px #f2a9cf}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.28)}}
+footer{padding:25px;color:#9878a8}
+@media(max-width:650px){main{padding-top:55px}.gallery{grid-template-columns:repeat(2,1fr);gap:12px}.photo-card img{height:155px}.panel{padding:17px}.bow{font-size:30px}}
+@media(max-width:380px){.gallery{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="bow tl">🎀</div><div class="bow tr">🎀</div><div class="bow bl">🎀</div><div class="bow br">🎀</div>
+<div class="butterfly b1">🦋</div><div class="butterfly b2">🦋</div><div class="butterfly b3">🦋</div>
+<main>
+  <div class="panel">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open birthday letter">💌</div>
+    <p> A little surprise is waiting for you </p>
+    <button id="openLetter">Open your letter</button>
+    <div id="letter" class="note">To someone truly special, may your day be filled with love, laughter and countless beautiful moments. 💜</div>
+  </div>
+
+  <h1 class="birthday-title">Happy Birthday<br><span id="birthdayName">SARVANI</span> <span class="red-heart">❤️</span></h1>
+  <p class="subtitle">Wishing you endless happiness, beautiful memories and a year as lovely as your smile. ✨</p>
+  <button id="musicButton">♫ Play birthday music</button>
+  <button id="heartsButton">Send you love 💗</button>
+
+  <section class="panel">
+    <h2>Our Little Scrapbook 🌸</h2>
+    <p>Add your favourite six memories below. Replace the image files in the <b>images</b> folder using the filenames shown.</p>
+    <div class="gallery">
+      <div class="photo-card"><img src="images/memory1.jpg" alt="Memory one"><p>Our beautiful moment 💜</p></div>
+      <div class="photo-card"><img src="images/memory2.jpg" alt="Memory two"><p>Unforgettable memories 🌸</p></div>
+      <div class="photo-card"><img src="images/memory3.jpg" alt="Memory three"><p>Forever special ✨</p></div>
+      <div class="photo-card"><img src="images/memory4.jpg" alt="Memory four"><p>Sweet memories 🦋</p></div>
+      <div class="photo-card"><img src="images/memory5.jpg" alt="Memory five"><p>Moments to remember 💕</p></div>
+      <div class="photo-card"><img src="images/memory6.jpg" alt="Memory six"><p>Always in my heart 🎀</p></div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>A little birthday surprise 🎁</h2>
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open gift">🎁</div>
+    <div class="hidden-message" id="giftMessage">Surprise, Sarvani! You deserve all the happiness in the world. ❤️</div>
+  </section>
+
+  <section class="panel">
+    <h2>Make a wish ✨</h2>
+    <p class="note">May every little wish in your heart find its way to you. Keep shining, keep smiling and keep being wonderful. ❤️</p>
+    <button id="wishButton">Make a wish 🌟</button>
+    <div id="wishMessage" class="hidden-message">May your year be full of magic, love and laughter! 💖</div>
+  </section>
+  <footer>Made with love, just for Sarvani ❤️<br><strong>Best wishes from your Nanna ❤️</strong></footer>
+</main>
+<script>
+const openLetter=()=>{document.getElementById('letter').style.display='block';document.getElementById('envelope').classList.add('open')};
+document.getElementById('openLetter').addEventListener('click',openLetter);
+document.getElementById('envelope').addEventListener('click',openLetter);
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+function giftReveal(){const m=document.getElementById('giftMessage');m.style.display=m.style.display==='block'?'none':'block';burst(22)}
+document.getElementById('gift').addEventListener('click',giftReveal);
+document.getElementById('gift').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();giftReveal()}});
+document.getElementById('wishButton').addEventListener('click',()=>{document.getElementById('wishMessage').style.display='block';burst(30)});
+document.getElementById('heartsButton').addEventListener('click',()=>burst(45));
+function burst(count){for(let i=0;i<count;i++){const s=document.createElement('span');s.textContent=['❤️','💗','💖','✨'][Math.floor(Math.random()*4)];s.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:${35+Math.random()*40}vh;font-size:${16+Math.random()*22}px;z-index:10;pointer-events:none;transition:transform 1.5s ease,opacity 1.5s ease`;document.body.appendChild(s);requestAnimationFrame(()=>{s.style.transform=`translate(${(Math.random()-.5)*240}px,${-80-Math.random()*220}px) rotate(${Math.random()*180}deg)`;s.style.opacity='0'});setTimeout(()=>s.remove(),1600)}}
+setInterval(()=>{const p=document.createElement('span');p.className='petal';p.textContent=Math.random()>.5?'🌸':'💗';p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*16)+'px';p.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),15000)},850);
+// Gentle original melody generated with Web Audio; no external music file required.
+let audioCtx=null, musicTimer=null, noteIndex=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,587.33,659.25,523.25];
+function playNote(){if(!audioCtx)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=notes[noteIndex++%notes.length];gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.04);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.48);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.5)}
+document.getElementById('musicButton').addEventListener('click',async()=>{const b=document.getElementById('musicButton');if(musicTimer){clearInterval(musicTimer);musicTimer=null;b.textContent='♫ Play birthday music';return}audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')await audioCtx.resume();playNote();musicTimer=setInterval(playNote,520);b.textContent='♫ Pause birthday music'});
+</script>
+</body>
+</html>
